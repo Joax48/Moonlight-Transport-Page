@@ -1,0 +1,143 @@
+
+#home{
+    background-image:url("../assets/mct/mct20.JPG");
+    width: 100%;
+    height: 50vh;
+    min-height: 400px;
+    max-height: 50vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 0px;
+
+}
+#home h2{
+   color: #fff;
+    font-size: 3.2rem;
+    letter-spacing:1px 
+}
+#home p{
+    width: 50%;
+   color: #fff;
+    font-size: 2.1rem;
+    line-height: 25px;
+    
+}
+#intro{
+   width: 80%;
+    margin: auto;
+    padding-top: 80px;
+    padding-bottom: 50px;
+}
+#intro .more-about{
+    flex-basis:48% ;
+    padding: 30px 2p x;
+}
+#intro .more-about img{
+    width: 110%;
+    max-height: 500px;
+    max-width: 800px;
+}
+#intro h1{
+    padding-top: 0;
+    line-height: 54px;
+}
+#intro  h1::after{
+    content:'';
+    display: block;
+    position: inherit;
+    width: 80px;
+    height: 3px;
+    
+    background: #43b02a;
+}
+#intro .more-about p{
+    padding: 15px 0 25px;
+    text-align: justify;
+}
+#intro .more-about a{
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 13px 40px;
+    background-color: #005eb8;
+    color: #fff;
+    border-radius: 5px;
+    font-weight: 600;
+    
+}
+
+#features{
+    padding:5vw 8vw 0 8vw;
+    text-align: center;
+}
+#features .fea-base{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    grid-gap: 1rem;
+    margin-top: 50px;
+    
+}
+#features .fea-box{
+    background: #F9F9FF;
+    
+}
+#features .fea-box i{
+    font-size: 2.3rem;
+    color: #005eb8;
+    align-content: center;
+}
+#features .fea-box h3{
+    font-size: 1.2rem;
+    font-weight: 600;
+    color:  rgb(46,46,59);
+    padding: 13px 0 7px 0;
+        text-align: center;
+}
+#features .fea-box p{
+    font-size: 1rem;
+    font-weight: 400;
+    color:  rgb(70,70,87);
+    
+}
+
+#trust{
+    text-align: center;
+    padding-left: 8vw;
+    padding-right: 8vw;
+    padding-bottom:40px;
+}
+#trust .trust-img{
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#trust .trust-img img{
+    width: 130px;
+    height: auto;
+    transition: 0.3s ease;
+}
+#trust .trust-img img:hover{
+        width:  140px;
+        height: auto;
+    }
+
+
+@media(max-width:769px){
+#features{
+    padding: 8vw 4vw 4vw 4vw;
+    max-width: 350px;
+}}
+
+@media(max-width:475px){
+#home h2{
+    font-size: 1.9rem;
+   
+}
+#home p{
+    font-size: 1.2rem;
+}}
